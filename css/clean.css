@@ -55,7 +55,7 @@ p{margin:0}
 
 /* about */
 .about{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:start}
-.about-photo{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.about-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:16px}
 .about p{color:var(--fg2);font-size:17px}
 .about p+p{margin-top:12px}
 .info{display:grid;gap:10px;margin:24px 0 0;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
