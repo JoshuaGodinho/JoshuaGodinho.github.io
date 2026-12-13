@@ -23,7 +23,7 @@
     <link rel="stylesheet" href="css/skill-bubbles.css">
     <link rel="stylesheet" href="css/project-links.css">
 
-    <meta name="description" content="Joshua Godinho, Software Engineer at Crusoe in Fremont, CA, focused on cloud computing and backend development. Experience, projects, and resume.">
+    <meta name="description" content="Joshua Godinho, Software Engineer II at Crusoe in the San Francisco Bay Area, building GPU fleet observability, alerting and backend systems in Go and Kubernetes. Experience, projects, and resume.">
     <meta name="author" content="Joshua Godinho">
     <link rel="canonical" href="https://joshuagodinho.github.io/">
     <link rel="icon" href="favicon.ico" sizes="any">
@@ -32,7 +32,7 @@
     <meta name="theme-color" content="#000000">
 
     <meta property="og:title" content="Joshua Godinho | Software Engineer">
-    <meta property="og:description" content="Joshua Godinho, Software Engineer at Crusoe in Fremont, CA, focused on cloud computing and backend development. Experience, projects, and resume.">
+    <meta property="og:description" content="Joshua Godinho, Software Engineer II at Crusoe in the San Francisco Bay Area, building GPU fleet observability, alerting and backend systems in Go and Kubernetes. Experience, projects, and resume.">
     <meta property="og:image" content="https://joshuagodinho.github.io/images/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -43,7 +43,7 @@
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Joshua Godinho | Software Engineer">
-    <meta name="twitter:description" content="Joshua Godinho, Software Engineer at Crusoe in Fremont, CA, focused on cloud computing and backend development. Experience, projects, and resume.">
+    <meta name="twitter:description" content="Joshua Godinho, Software Engineer II at Crusoe in the San Francisco Bay Area, building GPU fleet observability, alerting and backend systems in Go and Kubernetes. Experience, projects, and resume.">
     <meta name="twitter:image" content="https://joshuagodinho.github.io/images/og-image.jpg">
 
   </head>
@@ -132,10 +132,10 @@
 		          <div class="col-md-12 heading-section ftco-animate">
 		          	<h1 class="big">About</h1>
 		            <h2 class="mb-4">About Me</h2>
-		            <p>Hi, I am currently working as a Software Engineer at Crusoe. Prior to this, I was a Software Engineer at Accenture and Instahub. I am proficient in Cloud Computing and Backend development. When I am not coding you'll most likely find me playing soccer.</p>
+		            <p>Hi, I'm a Software Engineer II at Crusoe, where I build the observability and health systems behind Crusoe Command Center, a platform that helps customers monitor and operate large GPU fleets. I work mostly in Go, Kubernetes and time-series data, with a focus on performance, reliability and clear, actionable alerting. Before Crusoe, I built serverless AWS microservices at Instahub and .NET claims software at Accenture. I hold an M.S. in Computer Science &amp; Engineering from Santa Clara University and am an AWS Certified Solutions Architect (Associate). When I'm not coding, you'll most likely find me playing soccer.</p>
 		            <ul class="about-info mt-4 px-md-0 px-2">
 		            	<li class="d-flex"><span>Name:</span> <span>Joshua Godinho</span></li>
-		            	<li class="d-flex"><span>Address:</span> <span>Fremont, California, USA</span></li>
+		            	<li class="d-flex"><span>Address:</span> <span>Mountain View, California, USA</span></li>
 		            	<li class="d-flex"><span>Email:</span> <span>jgodinhojoshua@gmail.com</span></li>
 
 		            </ul>
@@ -179,21 +179,49 @@
 		<h1 class="text-center">Work Experience</h1>
 		<ul class="timeline">
 		  <li>
-			<div class="timeline-date">July 2025 – Present</div>
+			<div class="timeline-date">July 2026 – Present</div>
 			<div class="timeline-card">
 				<img src="images/crusoe.png" alt="Crusoe" class="company-logo">
 			<div class="timeline-content">
 			  <h3 class="company">Crusoe</h3>
-			  <h4 class="role">Software Engineer</h4>
+			  <h4 class="role">Software Engineer II</h4>
 			  <p class="description">
-				Backend Engineer on the Observability team at Crusoe, architecting and scaling high-throughput telemetry systems supporting metrics, logs, tracing, and alerting across distributed cloud environments. Focused on performance engineering, data pipeline reliability, and Golang-based platform abstractions to ensure durable, scalable, and contract-driven observability infrastructure.
+				Lead the health-status engine behind Command Center Health, which turns GPU telemetry, lifecycle events and agent signals into a clear health state for every virtual machine and Kubernetes node, so customers get an actionable view of their fleet without manual inspection.
+			  </p>
+			  <p class="description">
+				Built an end-to-end GPU alerting pipeline that routes hardware faults to customers and support in near real time, and mentor newer engineers and interns on system design, code quality and production readiness.
 			  </p>
 			  <h4 class="skills-label">Skills:</h4>
 			  <div class="skill-bubbles">
 				<span class="skill-bubble">Golang</span>
 				<span class="skill-bubble">Kubernetes</span>
+				<span class="skill-bubble">Observability</span>
+				<span class="skill-bubble">Alerting</span>
 				<span class="skill-bubble">Distributed Systems</span>
-				<span class="skill-bubble">Microservices</span>
+			  </div>
+			</div>
+			</div>
+		  </li>
+		  <li>
+			<div class="timeline-date">July 2025 – July 2026</div>
+			<div class="timeline-card">
+				<img src="images/crusoe.png" alt="Crusoe" class="company-logo">
+			<div class="timeline-content">
+			  <h3 class="company">Crusoe</h3>
+			  <h4 class="role">Software Engineer I</h4>
+			  <p class="description">
+				Core contributor to Crusoe Command Center, a unified operations platform that brings monitoring, alerting and shared customer and support visibility to thousands of GPUs. Delivered the real-time cluster Topology View for its first release, cutting fleet troubleshooting from hours to seconds.
+			  </p>
+			  <p class="description">
+				Performance-tested and tuned the time-series data paths to sustain high-volume ingestion with fast queries, and built concurrent metrics pipelines in Go with CI checks that keep metrics contracts consistent across services.
+			  </p>
+			  <h4 class="skills-label">Skills:</h4>
+			  <div class="skill-bubbles">
+				<span class="skill-bubble">Golang</span>
+				<span class="skill-bubble">Prometheus</span>
+				<span class="skill-bubble">Time-Series Databases</span>
+				<span class="skill-bubble">Performance Testing</span>
+				<span class="skill-bubble">CI/CD</span>
 			  </div>
 			</div>
 			</div>
@@ -206,19 +234,18 @@
 			  <h3 class="company">Instahub</h3>
 			  <h4 class="role">Software Engineer Intern</h4>
 			  <p class="description">
-				Designed and deployed scalable backend and cloud solutions  for Instahub's IOT dashboard which shows a data driven analysis from parameters which are fetched from data loggers
+				Built serverless backend services on AWS, writing Lambda functions in Python and Node.js that keep shared data consistent across 15 microservices and enable real-time data exchange.
 			  </p>
 			  <p class="description">
-				I worked on building deployment pipelines, optimizing authentication workflows and microservices for performance and for this I used various AWS services like Lambda, API Gateways, Cloudformation, Cloudwatch, RDS and many more along with Python and React.  
+				Added API caching that cut redundant backend calls by 65%, saving an estimated $40,000 a year in compute costs.
 			  </p>
 			  <h4 class="skills-label">Skills:</h4>
 			  <div class="skill-bubbles">
 				<span class="skill-bubble">AWS</span>
-				<span class="skill-bubble">React.js</span>
+				<span class="skill-bubble">AWS Lambda</span>
 				<span class="skill-bubble">Python</span>
+				<span class="skill-bubble">Node.js</span>
 				<span class="skill-bubble">Microservices</span>
-				<span class="skill-bubble">CI/CD</span>
-				
 			  </div>
 			</div>
 			</div>
@@ -231,10 +258,10 @@
 			  <h3 class="company">Accenture</h3>
 			  <h4 class="role">Associate Software Engineer</h4>
 			  <p class="description">
-				Engineered and optimized .NET applications for enterprise clients, Allstate Insurance.
+				Built and tested RESTful APIs in C# and ASP.NET Core for Allstate's insurance claims platform, and connected them to responsive Angular and Blazor front ends.
 			  </p>
 			  <p class="description">
-				I worked on features like claims tracking, specific UI components, and system performance using .NET, ASP.NET and Blazor to render the UI components using C#.
+				Automated build, test and deployment to Azure with Azure DevOps CI/CD. Together these improvements made claim filing and tracking 17% more efficient and cut average processing time from 5 days to 4.
 			  </p>
 			  <h4 class="skills-label">Skills:</h4>
 			  <div class="skill-bubbles">
@@ -243,6 +270,7 @@
 				<span class="skill-bubble">Blazor</span>
 				<span class="skill-bubble">C#</span>
 				<span class="skill-bubble">Angular</span>
+				<span class="skill-bubble">Azure DevOps</span>
 			  </div>
 			</div>
 			</div>
@@ -268,22 +296,22 @@
 					<img src="images/SCU.png" alt="Santa Clara University" class="company-logo">
 					<div class="timeline-content">									 
 					  <h3 class="company">Santa Clara University</h3>
-					  <h4 class="role">Masters in Computer Science</h4>
+					  <h4 class="role">M.S. Computer Science &amp; Engineering</h4>
 					  <p class="description">
-						Relevant Coursework: Solutions Architecture and the Cloud, Design Patterns, Object Oriented Design and Analysis, Advanced Operating Systems
+						Graduate Research Assistant. Relevant coursework: Advanced Operating Systems, Design Patterns, Solutions and Cloud Architecture.
 					  </p>
 					</div>
 					</div>
 				  </li>
 				  <li>
-					<div class="timeline-date">July 2018 – Jun 2022</div>
+					<div class="timeline-date">Jul 2018 – Jun 2022</div>
 					<div class="timeline-card">
 					<img src="images/Mumbai.png" alt="University of Mumbai" class="company-logo">
 					<div class="timeline-content">
 					  <h3 class="company">University of Mumbai</h3>
-					  <h4 class="role">Bachelors in Computer Engineering</h4>
+					  <h4 class="role">B.E. Computer Science</h4>
 					  <p class="description">
-						Relevant Coursework: Data Structures, Advanced Algorithms, Distributed Systems, Machine Learning
+						Relevant coursework: Cloud Computing, Advanced Algorithms, Computer Networks.
 					  </p>
 					</div>
 					</div>
@@ -311,58 +339,58 @@
 								<span>Golang</span>
 							</div>
 							<div class="skill-item">
-								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java">
-								<span>Java</span>
-							</div>
-							<div class="skill-item">
 								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python">
 								<span>Python</span>
+							</div>
+							<div class="skill-item">
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java">
+								<span>Java</span>
 							</div>
 							<div class="skill-item">
 								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#">
 								<span>C#</span>
 							</div>
 							<div class="skill-item">
-								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C">
-								<span>C</span>
-							</div>
-						</div>
-					</div>
-				</div>
-				<!-- Backend Technologies -->
-				<div class="row mb-5">
-					<div class="col-md-12">
-						<h3 class="skill-category-title">Backend Technologies</h3>
-						<div class="skills-grid">
-							<div class="skill-item">
-								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js">
-								<span>Node.js</span>
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript">
+								<span>JavaScript</span>
 							</div>
 							<div class="skill-item">
-								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express.js">
-								<span>Express.js</span>
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript">
+								<span>TypeScript</span>
 							</div>
 							<div class="skill-item">
-								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt=".NET">
-								<span>.NET</span>
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="SQL">
+								<span>SQL</span>
 							</div>
 							<div class="skill-item">
-								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET">
-								<span>ASP.NET</span>
-							</div>
-							<div class="skill-item">
-								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="Spring Boot">
-								<span>Spring Boot</span>
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash">
+								<span>Bash</span>
 							</div>
 						</div>
 					</div>
 				</div>
 
-				<!-- Cloud & DevOps -->
+				<!-- Infrastructure &amp; Cloud -->
 				<div class="row mb-5">
 					<div class="col-md-12">
-						<h3 class="skill-category-title">Cloud & DevOps</h3>
+						<h3 class="skill-category-title">Infrastructure &amp; Cloud</h3>
 						<div class="skills-grid">
+							<div class="skill-item">
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain-wordmark.svg" alt="Kubernetes">
+								<span>Kubernetes</span>
+							</div>
+							<div class="skill-item">
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/helm/helm-original.svg" alt="Helm">
+								<span>Helm</span>
+							</div>
+							<div class="skill-item">
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker">
+								<span>Docker</span>
+							</div>
+							<div class="skill-item">
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux">
+								<span>Linux</span>
+							</div>
 							<div class="skill-item">
 								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS">
 								<span>AWS</span>
@@ -372,42 +400,74 @@
 								<span>GCP</span>
 							</div>
 							<div class="skill-item">
-								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain-wordmark.svg" alt="Kubernetes">
-								<span>Kubernetes</span>
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="GitLab CI/CD">
+								<span>GitLab CI/CD</span>
 							</div>
 							<div class="skill-item">
-								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker">
-								<span>Docker</span>
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azuredevops/azuredevops-original.svg" alt="Azure DevOps">
+								<span>Azure DevOps</span>
 							</div>
-							<div class="skill-item">
-								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original-wordmark.svg" alt="Terraform">
-								<span>Terraform</span>
-							</div>
-
 						</div>
 					</div>
 				</div>
 
-				<!-- Tools & Databases -->
+				<!-- Observability -->
 				<div class="row mb-5">
 					<div class="col-md-12">
-						<h3 class="skill-category-title">Databases</h3>
+						<h3 class="skill-category-title">Observability</h3>
 						<div class="skills-grid">
 							<div class="skill-item">
-								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original-wordmark.svg" alt="Timeseries Database">
-								<span>Timeseries Database</span>
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg" alt="Prometheus">
+								<span>Prometheus</span>
 							</div>
 							<div class="skill-item">
-								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB">
-								<span>MongoDB</span>
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" alt="Grafana">
+								<span>Grafana</span>
+							</div>
+							<div class="skill-item">
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original-wordmark.svg" alt="Time-Series Databases">
+								<span>Time-Series Databases</span>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Frameworks &amp; Data -->
+				<div class="row mb-5">
+					<div class="col-md-12">
+						<h3 class="skill-category-title">Frameworks &amp; Data</h3>
+						<div class="skills-grid">
+							<div class="skill-item">
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js">
+								<span>Node.js</span>
+							</div>
+							<div class="skill-item">
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt=".NET / ASP.NET">
+								<span>.NET / ASP.NET</span>
+							</div>
+							<div class="skill-item">
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React">
+								<span>React</span>
+							</div>
+							<div class="skill-item">
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="Angular">
+								<span>Angular</span>
+							</div>
+							<div class="skill-item">
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis">
+								<span>Redis</span>
+							</div>
+							<div class="skill-item">
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ">
+								<span>RabbitMQ</span>
 							</div>
 							<div class="skill-item">
 								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL">
 								<span>PostgreSQL</span>
 							</div>
 							<div class="skill-item">
-								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL">
-								<span>MySQL</span>
+								<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB">
+								<span>MongoDB</span>
 							</div>
 						</div>
 					</div>
@@ -430,13 +490,13 @@
 							<div class="project img ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/project-10.webp);">
 								<div class="overlay"></div>
 								<div class="text text-center p-4">
-									<h3><a href="https://github.com/JoshuaGodinho/AI-Powered-Microservice-Architecture">AI-Powered Ecommerce Platform</a></h3>
-									<span>microservices, Event-driven, Artificial intelligence</span>
+									<h3><a href="https://github.com/JoshuaGodinho/AI-Powered-Microservice-Architecture">CartIQ: AI-Powered Ecommerce Platform</a></h3>
+									<span>Microservice storefront with Redis caching, a RabbitMQ event bus for real-time price and inventory updates, and a RAG shopping assistant for natural-language search</span>
 								</div>
 							</div>
-							<h4 class="project-title text-center mt-2">AI-Powered Microservice Architecture</h4>
+							<h4 class="project-title text-center mt-2">CartIQ: AI-Powered Ecommerce Platform</h4>
 							<div class="project-links text-center">
-								<a class="project-link-btn" href="https://github.com/JoshuaGodinho/AI-Powered-Microservice-Architecture" target="_blank" rel="noopener noreferrer" aria-label="Code: AI-Powered Microservice Architecture">Code</a>
+								<a class="project-link-btn" href="https://github.com/JoshuaGodinho/AI-Powered-Microservice-Architecture" target="_blank" rel="noopener noreferrer" aria-label="Code: CartIQ">Code</a>
 							</div>
 							<div class="skill-bubbles">
 								<span class="skill-bubble">.NET Aspire</span>
@@ -642,7 +702,7 @@
           			<span class="icon-map-signs"></span>
           		</div>
           		<h3 class="mb-4">Address</h3>
-	            <p>Fremont, CA</p>
+	            <p>Mountain View, CA</p>
 	          </div>
           </div>
           <div class="col-md-6 col-lg-4 d-flex ftco-animate">
