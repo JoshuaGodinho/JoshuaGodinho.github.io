@@ -13,7 +13,7 @@
    3. Shared components (button, tag list, label, card)
    4. Site header and navigation
    5. Sections: hero, about, timeline, skills, projects,
-      leadership, contact
+      contact
    6. Footer, toast, reveal animation
    7. Responsive
    ========================================================================== */
@@ -269,30 +269,6 @@ a:hover {
   background: var(--color-surface);
 }
 
-.card__title {
-  margin-bottom: var(--space-3);
-  font-size: var(--text-md);
-}
-
-.bullet-list {
-  margin: 0;
-  padding-left: 18px;
-  font-size: 0.9375rem;
-  color: var(--color-text-muted);
-}
-
-.bullet-list li {
-  margin-bottom: 10px;
-}
-
-.bullet-list li::marker {
-  color: var(--color-text-subtle);
-}
-
-.bullet-list strong {
-  font-weight: 600;
-  color: var(--color-text);
-}
 
 .icon-button {
   display: grid;
@@ -770,13 +746,6 @@ a:hover {
   padding-top: 14px;
 }
 
-/* Leadership */
-.leadership-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.25rem;
-}
-
 /* Contact */
 .contact-grid {
   display: grid;
@@ -972,7 +941,6 @@ a:hover {
   }
 
   .project-grid,
-  .leadership-grid,
   .contact-grid {
     grid-template-columns: 1fr;
   }

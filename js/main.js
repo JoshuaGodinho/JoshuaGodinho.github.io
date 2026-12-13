@@ -91,18 +91,28 @@
       linksById[link.getAttribute('href').slice(1)] = link;
     });
 
+    var navIds = Object.keys(linksById);
+
+    function setActive(id) {
+      navIds.forEach(function (key) {
+        linksById[key].classList.toggle('is-active', key === id);
+        if (key === id) linksById[key].setAttribute('aria-current', 'true');
+        else linksById[key].removeAttribute('aria-current');
+      });
+    }
+
     var sectionObserver = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        var link = linksById[entry.target.id];
-        if (!entry.isIntersecting || !link) return;
-        Object.keys(linksById).forEach(function (id) {
-          linksById[id].classList.remove('is-active');
-          linksById[id].removeAttribute('aria-current');
-        });
-        link.classList.add('is-active');
-        link.setAttribute('aria-current', 'true');
+        if (entry.isIntersecting && linksById[entry.target.id]) setActive(entry.target.id);
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
+
+    // The last section is often too short to reach the middle of the screen,
+    // so mark it active once the page is scrolled to the bottom.
+    window.addEventListener('scroll', function () {
+      var atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      if (atBottom) setActive(navIds[navIds.length - 1]);
+    }, { passive: true });
 
     document.querySelectorAll('main section[id]').forEach(function (section) {
       sectionObserver.observe(section);

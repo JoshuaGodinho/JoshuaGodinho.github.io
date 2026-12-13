@@ -6,7 +6,7 @@ Personal portfolio of Joshua Godinho, Software Engineer. Live at https://joshuag
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The whole site. One `<section>` per nav item, in page order: `home`, `about`, `experience`, `education`, `skills`, `projects`, `leadership`, `contact` |
+| `index.html` | The whole site. One `<section>` per nav item, in page order: `home`, `about`, `experience`, `education`, `skills`, `projects`, `contact` |
 | `css/styles.css` | All styles. Design tokens (colors, spacing, type) sit at the top, followed by numbered sections |
 | `js/main.js` | Theme toggle, mobile menu, active nav link, scroll fade-ins and the copy-email button. No libraries |
 | `images/` | Profile photo (`profile.webp`, `profile-portrait.webp`), company logos, favicons and `og-image.jpg` (the 1200x630 link preview) |
