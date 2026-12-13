@@ -95,7 +95,7 @@ body, html {
   height: auto; /* Maintain aspect ratio */
   margin: 0 5px; /* Optional: Add spacing between icons */
 }
-#resume-section{
+#resume-section, #education-section{
   @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap");
 
 *,
