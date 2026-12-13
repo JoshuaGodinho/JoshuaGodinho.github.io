@@ -143,3 +143,15 @@ p{margin:0}
   .info div{grid-template-columns:84px 1fr}
 }
 @media print{.js .reveal{opacity:1;transform:none}.nav,.toast{display:none}}
+
+/* multiple roles at one company */
+.role-count{color:var(--fg3);font-size:14px}
+.roles{list-style:none;margin:16px 0 0;padding:0 0 0 22px;position:relative}
+.roles::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:var(--line);border-radius:2px}
+.role-item{position:relative;padding-bottom:22px}
+.role-item:last-child{padding-bottom:0}
+.role-item::before{content:"";position:absolute;left:-22px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.role-item:not(:first-child)::before{border-color:var(--fg3)}
+.role-item .role{font-weight:600}
+.role-date{color:var(--fg3);font-size:13.5px;font-weight:500}
+.role-item .desc{margin-top:8px}
