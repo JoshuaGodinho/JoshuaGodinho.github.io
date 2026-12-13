@@ -15,10 +15,9 @@
   <rect width="640" height="400" fill="url(#dots)"/>
   <circle cx="560" cy="60" r="120" fill="#fecdd3" opacity=".35"/>
   <circle cx="70" cy="360" r="90" fill="#fecdd3" opacity=".3"/>
-  <rect x="225" y="85" width="190" height="190" rx="36" fill="#ffffff" filter="url(#shadow)"/>
-  <g transform="translate(245 105) scale(1.25)" fill="none" stroke="#e11d48" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" color="#e11d48">
+  <rect x="225" y="105" width="190" height="190" rx="36" fill="#ffffff" filter="url(#shadow)"/>
+  <g transform="translate(245 125) scale(1.25)" fill="none" stroke="#e11d48" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" color="#e11d48">
   <rect x="10" y="18" width="100" height="64" rx="10"/><path d="M52 36v28l22-14z" fill="currentColor" fill-opacity=".15"/>
   <path d="M22 96h76M34 106h52"/>
   </g>
-  <text x="320" y="336" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" letter-spacing="2.5" font-weight="600" fill="#e11d48" opacity=".8">DEEP LEARNING</text>
 </svg>

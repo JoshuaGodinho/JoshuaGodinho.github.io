@@ -15,11 +15,10 @@
   <rect width="640" height="400" fill="url(#dots)"/>
   <circle cx="560" cy="60" r="120" fill="#bae6fd" opacity=".35"/>
   <circle cx="70" cy="360" r="90" fill="#bae6fd" opacity=".3"/>
-  <rect x="225" y="85" width="190" height="190" rx="36" fill="#ffffff" filter="url(#shadow)"/>
-  <g transform="translate(245 105) scale(1.25)" fill="none" stroke="#0284c7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" color="#0284c7">
+  <rect x="225" y="105" width="190" height="190" rx="36" fill="#ffffff" filter="url(#shadow)"/>
+  <g transform="translate(245 125) scale(1.25)" fill="none" stroke="#0284c7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" color="#0284c7">
   <rect x="10" y="16" width="64" height="44" rx="12"/><path d="M26 60l-6 14 18-14"/>
   <rect x="46" y="52" width="64" height="40" rx="12" fill="currentColor" fill-opacity=".12"/><path d="M94 92l6 13-18-13"/>
   <path d="M24 34h36M24 44h22M60 68h36M60 77h22"/>
   </g>
-  <text x="320" y="336" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" letter-spacing="2.5" font-weight="600" fill="#0284c7" opacity=".8">REAL-TIME MESSAGING</text>
 </svg>

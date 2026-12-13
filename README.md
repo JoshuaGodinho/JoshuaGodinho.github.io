@@ -10,7 +10,7 @@ Personal portfolio of Joshua Godinho, Software Engineer. Live at https://joshuag
 | `css/styles.css` | All styles. Design tokens (colors, spacing, type) sit at the top, followed by numbered sections |
 | `js/main.js` | Theme toggle, mobile menu, active nav link, scroll fade-ins and the copy-email button. No libraries |
 | `images/` | Profile photo (`profile.webp`, `profile-portrait.webp`), company logos, favicons and `og-image.jpg` (the 1200x630 link preview) |
-| `images/projects/` | Project cover images: 640x400 SVGs with a tinted background, a dotted grid and one line icon. To add one, copy an existing SVG and change the colors, the icon and the label |
+| `images/projects/` | Project cover images: 640x400 SVGs with a tinted background, a dotted grid and one line icon. To add one, copy an existing SVG and change the colors and the icon |
 | `*.pdf` | Resume and project papers linked from the page |
 
 ## Conventions
